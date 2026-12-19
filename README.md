@@ -2,7 +2,7 @@
 
 <html lang="ru">
 <head>
-<meta charset="utf-8"/><meta content="width=device-width, initial-scale=1" name="viewport"/>
+<meta charset="utf-8"/><meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=5, viewport-fit=cover"/>
 <title>А вы уверены, что уже проснулись?</title>
 <style>
 @import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Manrope:wght@300;400;500;600&display=swap');
@@ -83,6 +83,40 @@ body{background:#080d18;background-image:radial-gradient(ellipse at 12% 8%,#5364
 .source-item{padding:24px;background:#f4f0e9;border:1px solid #b9ad9b;border-radius:2px 18px 2px 18px;box-shadow:0 12px 35px #18223512}
 .source-item b{font:600 1.35rem/1.15 'Cormorant Garamond',serif;color:#594b3b}.source-item p{font-size:.9rem;line-height:1.65;color:#303347}.source-item a{color:#705b3f;font-size:.85rem;text-underline-offset:4px}.source-note{margin:28px auto 0;max-width:800px;text-align:center;color:#5f5a55;font-size:.85rem}
 @media(max-width:760px){.source-list{grid-template-columns:1fr}.source-item{padding:21px}}
+
+
+/* GitHub Pages: усиленная адаптация для телефонов */
+@media screen and (max-width: 900px) {
+  html, body { width: 100%; max-width: 100%; overflow-x: hidden; }
+  .wrap { width: min(100% - 32px, 680px); }
+  .hero { min-height: 88svh; min-height: 88vh; }
+  .hero-inner { width: 100%; padding: 104px 18px 76px; }
+  .hero h1 { font-size: clamp(3rem, 13vw, 5rem); line-height: .96; overflow-wrap: anywhere; }
+  .hero .subtitle { font-size: clamp(1.2rem, 5.2vw, 1.65rem); }
+  .orb { right: -20%; top: 8%; width: 62vw; opacity: .42; }
+  .section { min-height: auto; padding: 64px 0; }
+  .section-grid, .section:nth-of-type(even) .section-grid { display: flex; flex-direction: column; gap: 16px; width: 100%; }
+  .section-grid > div:not(.art) { order: 2; width: 100%; min-width: 0; padding: 20px 18px; }
+  .section-grid > .art { order: 1; width: 100%; height: 230px; min-width: 0; }
+  .section:nth-child(even) .art { order: 1; }
+  .section h2 { font-size: clamp(2.45rem, 10.5vw, 3.5rem); overflow-wrap: anywhere; }
+  .copy { max-width: 100%; font-size: 1rem; }
+  .copy p, .fact p { text-align: left; }
+  .source-list { grid-template-columns: 1fr !important; }
+  .source-item { min-width: 0; overflow-wrap: anywhere; padding: 20px; }
+  .closing .wrap { width: calc(100% - 32px); padding: 28px 20px; }
+  .closing h2 { font-size: clamp(2.6rem, 11vw, 3.8rem); }
+  img, video, iframe, table { max-width: 100%; }
+}
+@media screen and (max-width: 420px) {
+  .eyebrow { font-size: .64rem; letter-spacing: .18em; }
+  .hero-note { margin-top: 36px; font-size: .7rem; }
+  .section-grid > .art { height: 195px; }
+  .symbol { font-size: 7rem; }
+  .symbol.door { width: 118px; height: 180px; }
+  .symbol.mirror { width: 145px; height: 190px; }
+  .source-item b { font-size: 1.2rem; }
+}
 
 </style>
 </head>
